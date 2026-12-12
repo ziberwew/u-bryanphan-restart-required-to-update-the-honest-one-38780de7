@@ -1,8 +1,8 @@
 # Restart Required to Update: The Honest One-Line Popup
 
-![competition](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)
-![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ziberwew/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ziberwew/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/reward.svg)
+[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ziberwew/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ziberwew/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
 One line, brutally honest: the "Restart Required to Install Updates" popup
 that strikes when an 11-hour render reaches 99%, then offers two buttons —
